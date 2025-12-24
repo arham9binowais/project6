@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gusto Italiano | Authentic Italian Restaurant</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="restaurant-styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-utensils me-2"></i>
+                <span class="brand-text">Gusto Italiano</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#chefs">Chefs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reservation">Reservation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-lg-3">
+                    <a href="#" class="nav-link cart-icon position-relative me-3">
+                        <i class="fas fa-shopping-basket"></i>
+                        <span class="cart-badge">2</span>
+                    </a>
+                    <a href="tel:+11234567890" class="btn btn-outline-primary">
+                        <i class="fas fa-phone me-2"></i>Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 hero-content">
+                    <span class="hero-subtitle">Authentic Italian Cuisine</span>
+                    <h1 class="hero-title">Taste the <span class="highlight">True</span> Flavors of Italy</h1>
+                    <p class="hero-description">Family-owned since 1985, serving traditional Italian dishes made with love and the finest ingredients imported directly from Italy.</p>
+                    <div class="hero-actions mt-4">
+                        <button class="btn btn-primary btn-lg me-3" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                            <i class="fas fa-calendar-alt me-2"></i>Book a Table
+                        </button>
+                        <a href="#menu" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-utensils me-2"></i>View Menu
+                        </a>
+                    </div>
+                    <div class="hero-stats mt-5">
+                        <div class="stat-item">
+                            <h3>35+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>150+</h3>
+                            <p>Menu Items</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-image">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Authentic Italian Pizza" class="img-fluid main-image">
+                        <div class="floating-image floating-1">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" 
+                                 alt="Pasta Dish">
+                        </div>
+                        <div class="floating-image floating-2">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w-300&q=80" 
+                                 alt="Italian Dessert">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Restaurant Interior" class="img-fluid">
+                        <div class="experience-badge">
+                            <span class="years">35</span>
+                            <span class="text">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 about-content">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">Welcome to Gusto Italiano</h2>
+                    <p>Founded in 1985 by the Romano family, Gusto Italiano brings the authentic taste of Italy to your table. Our recipes have been passed down through generations, preserving the traditional flavors and cooking techniques of our homeland.</p>
+                    
+                    <div class="features-grid mt-4">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div>
+                                <h4>Fresh Ingredients</h4>
+                                <p>Daily sourced organic vegetables and imported Italian ingredients</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-chef"></i>
+                            </div>
+                            <div>
+                                <h4>Master Chefs</h4>
+                                <p>Trained in Italy with 15+ years of culinary experience</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-wine-glass-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Fine Wines</h4>
+                                <p>Extensive selection of Italian wines curated by our sommelier</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div>
+                                <h4>Award Winning</h4>
+                                <p>Recipient of "Best Italian Restaurant" award 2020-2023</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-outline-primary mt-4">
+                        <i class="fas fa-book me-2"></i>Read Our Story
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Specialties</span>
+                <h2 class="section-title">Delicious Menu</h2>
+                <p class="section-description">Explore our authentic Italian dishes made with passion and tradition</p>
+            </div>
+            
+            <!-- Menu Categories -->
+            <div class="menu-categories mb-5">
+                <button class="menu-category-btn active" data-category="all">All</button>
+                <button class="menu-category-btn" data-category="antipasti">Antipasti</button>
+                <button class="menu-category-btn" data-category="pasta">Pasta</button>
+                <button class="menu-category-btn" data-category="pizza">Pizza</button>
+                <button class="menu-category-btn" data-category="main">Main Course</button>
+                <button class="menu-category-btn" data-category="dessert">Desserts</button>
+            </div>
+            
+            <!-- Menu Items Grid -->
+            <div class="row menu-items-grid">
+                <!-- Item 1 -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="antipasti">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Bruschetta">
+                            <div class="menu-badge">Chef's Special</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Bruschetta Classica</h3>
+                                <span class="menu-item-price">$12.99</span>
+                            </div>
+                            <p class="menu-item-description">Toasted bread topped with fresh tomatoes, garlic, basil, and extra virgin olive oil</p>
+                            <div class="menu-item-footer">
+                                <div class="menu-item-rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8</span>
+                                </div>
+                                <button class="btn-add-to-cart">
+                                    <i class="fas fa-plus"></i> Add to Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="pasta">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Pasta Carbonara">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Spaghetti Carbonara</h3>
+                                <span class="menu-item-price">$18.99</span>
+                            </div>
+                            <p class="menu-item-description">Classic Roman pasta with eggs, Pecorino Romano cheese, pancetta, and black pepper</p>
+                            <div class="menu-item-footer">
+                                <div class="menu-item-rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9</span>
+                                </div>
+                                <button class="btn-add-to-cart">
+                                    <i class="fas fa-plus"></i> Add to Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="pizza">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Margherita Pizza">
+                            <div class="menu-badge">Popular</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Pizza Margherita</h3>
+                                <span class="menu-item-price">$16.99</span>
+                            </div>
+                            <p class="menu-item-description">Neapolitan pizza with San Marzano tomatoes, mozzarella di bufala, fresh basil</p>
+                            <div class="menu-item-footer">
+                                <div class="menu-item-rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.7</span>
+                                </div>
+                                <button class="btn-add-to-cart">
+                                    <i class="fas fa-plus"></i> Add to Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 4 -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="main">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Osso Buco">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Osso Buco Milanese</h3>
+                                <span class="menu-item-price">$32.99</span>
+                            </div>
+                            <p class="menu-item-description">Braised veal shanks with vegetables, white wine, and broth, served with risotto</p>
+                            <div class="menu-item-footer">
+                                <div class="menu-item-rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.6</span>
+                                </div>
+                                <button class="btn-add-to-cart">
+                                    <i class="fas fa-plus"></i> Add to Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 5 -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="dessert">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Tiramisu">
+                            <div class="menu-badge">Best Seller</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Tiramisu Classico</h3>
+                                <span class="menu-item-price">$9.99</span>
+                            </div>
+                            <p class="menu-item-description">Layers of coffee-soaked ladyfingers and mascarpone cream, dusted with cocoa</p>
+                            <div class="menu-item-footer">
+                                <div class="menu-item-rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9</span>
+                                </div>
+                                <button class="btn-add-to-cart">
+                                    <i class="fas fa-plus"></i> Add to Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 6 -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="pasta">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Lasagna">
+                        </div>
+                        <div class="menu-card-content">
+                            <div class="menu-card-header">
+                                <h3 class="menu-item-title">Lasagna Bolognese</h3>
+                                <span class="menu-item-price">$19.99</span>
+                            </div>
+                            <p class="menu-item-description">Layers of pasta with rich meat sauce, béchamel, and Parmigiano-Reggiano</p>
+                            <div class="menu-item-footer">
+                                <div class="menu-item-rating">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8</span>
+                                </div>
+                                <button class="btn-add-to-cart">
+                                    <i class="fas fa-plus"></i> Add to Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-primary btn-lg">
+                    <i class="fas fa-book-open me-2"></i>View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chefs Section -->
+    <section class="chefs-section" id="chefs">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Meet Our Experts</span>
+                <h2 class="section-title">Our Master Chefs</h2>
+                <p class="section-description">Passionate chefs bringing authentic Italian flavors to your table</p>
+            </div>
+            
+            <div class="row">
+                <!-- Chef 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="chef-card">
+                        <div class="chef-image">
+                            <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Chef Marco">
+                            <div class="chef-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h3>Marco Rossi</h3>
+                            <span class="chef-role">Executive Chef</span>
+                            <p class="chef-bio">Trained in Naples with 20+ years of experience specializing in Neapolitan cuisine</p>
+                            <div class="chef-specialty">
+                                <i class="fas fa-utensils"></i>
+                                <span>Specialty: Pizza & Pasta</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chef 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="chef-card">
+                        <div class="chef-image">
+                            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Chef Sophia">
+                            <div class="chef-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h3>Sophia Conti</h3>
+                            <span class="chef-role">Pastry Chef</span>
+                            <p class="chef-bio">Award-winning pastry chef specializing in traditional Italian desserts and pastries</p>
+                            <div class="chef-specialty">
+                                <i class="fas fa-birthday-cake"></i>
+                                <span>Specialty: Desserts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chef 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="chef-card">
+                        <div class="chef-image">
+                            <img src="https://images.unsplash.com/photo-1595475038784-bbe439ff41e6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Chef Antonio">
+                            <div class="chef-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h3>Antonio Moretti</h3>
+                            <span class="chef-role">Sous Chef</span>
+                            <p class="chef-bio">Expert in Northern Italian cuisine with a focus on fresh, seasonal ingredients</p>
+                            <div class="chef-specialty">
+                                <i class="fas fa-fish"></i>
+                                <span>Specialty: Seafood</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section" id="reservation">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="reservation-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Restaurant Table" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="reservation-form-container">
+                        <span class="section-subtitle">Book Your Table</span>
+                        <h2 class="section-title">Make a Reservation</h2>
+                        <p class="section-description">Reserve your table online or call us at (555) 123-4567</p>
+                        
+                        <form class="reservation-form">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="tel" class="form-control" placeholder="Phone Number" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="number" class="form-control" placeholder="Number of Guests" min="1" max="20" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="date" class="form-control" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <select class="form-control" required>
+                                        <option value="">Select Time</option>
+                                        <option>12:00 PM</option>
+                                        <option>1:00 PM</option>
+                                        <option>2:00 PM</option>
+                                        <option>6:00 PM</option>
+                                        <option>7:00 PM</option>
+                                        <option>8:00 PM</option>
+                                        <option>9:00 PM</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <textarea class="form-control" rows="4" placeholder="Special Requests"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary w-100">
+                                        <i class="fas fa-calendar-check me-2"></i>Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        
+                        <div class="opening-hours mt-5">
+                            <h4>Opening Hours</h4>
+                            <ul class="hours-list">
+                                <li>
+                                    <span>Monday - Thursday</span>
+                                    <span>11:00 AM - 10:00 PM</span>
+                                </li>
+                                <li>
+                                    <span>Friday - Saturday</span>
+                                    <span>11:00 AM - 11:00 PM</span>
+                                </li>
+                                <li>
+                                    <span>Sunday</span>
+                                    <span>12:00 PM - 9:00 PM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Happy Customers</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best Italian food I've had outside of Italy! The pasta was perfectly al dente and the atmosphere was wonderful."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                             alt="Customer" class="author-image">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span class="author-role">Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely amazing! The tiramisu was to die for. We'll definitely be returning soon with friends!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                             alt="Customer" class="author-image">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span class="author-role">Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-brand">
+                        <i class="fas fa-utensils fa-2x me-2"></i>
+                        <h3>Gusto Italiano</h3>
+                    </div>
+                    <p class="footer-description">Bringing authentic Italian flavors to your table since 1985. Family recipes, quality ingredients, and warm hospitality.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#chefs">Our Chefs</a></li>
+                        <li><a href="#reservation">Reservation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Italia Street, Little Italy, NY 10013</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@gustoitaliano.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Open Daily: 11:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates, special offers, and new menu items.</p>
+                    <form class="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email" required>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Gusto Italiano. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div class="modal fade" id="reservationModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Book Your Table</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="reservation-form">
+                        <!-- Form will be populated by JavaScript -->
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="restaurant-script.js"></script>
+</body>
+</html>
